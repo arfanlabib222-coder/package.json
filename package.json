@@ -1,0 +1,12 @@
+{
+  "name": "tokra-bari-ai-bot",
+  "version": "1.0.0",
+  "description": "TokraBari Messenger AI Bot",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
